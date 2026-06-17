@@ -1,8 +1,8 @@
 import {
-    View,
-    FlatList,
-    StyleSheet,
-  } from 'react-native';
+  FlatList,
+  StyleSheet,
+  View,
+} from 'react-native';
   
   import { router } from 'expo-router';
   
@@ -35,6 +35,6 @@ import {
     container: {
       flex: 1,
       padding: 15,
-      backgroundColor: '#f8fafc',
+      backgroundColor: '#6e83ad',
     },
   });

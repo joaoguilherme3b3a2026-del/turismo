@@ -1,10 +1,10 @@
 import {
-    ScrollView,
-    View,
-    Text,
-    Image,
-    StyleSheet,
-  } from 'react-native';
+  Image,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
+} from 'react-native';
   
   import { useLocalSearchParams } from 'expo-router';
   
@@ -49,35 +49,37 @@ import {
     );
   }
   
-  const styles = StyleSheet.create({
-    container: {
-      flex: 1,
-      backgroundColor: '#fff',
-    },
-  
-    image: {
-      width: '100%',
-      height: 300,
-    },
-  
-    content: {
-      padding: 20,
-    },
-  
-    title: {
-      fontSize: 30,
-      fontWeight: 'bold',
-      marginBottom: 10,
-    },
-  
-    city: {
-      fontSize: 20,
-      color: '#64748b',
-      marginBottom: 20,
-    },
-  
-    description: {
-      fontSize: 18,
-      lineHeight: 28,
-    },
-  });
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#f8fafc',
+  },
+
+  image: {
+    width: '100%',
+    height: 350,
+  },
+
+  content: {
+    padding: 25,
+  },
+
+  title: {
+    fontSize: 32,
+    fontWeight: 'bold',
+    marginBottom: 10,
+  },
+
+  city: {
+    fontSize: 18,
+    color: '#0E7490',
+    marginBottom: 20,
+    fontWeight: '600',
+  },
+
+  description: {
+    fontSize: 18,
+    lineHeight: 32,
+    color: '#334155',
+  },
+});

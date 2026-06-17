@@ -8,7 +8,7 @@ export default function RootLayout() {
         options={{
           title: 'Início',
           headerStyle: {
-            backgroundColor: '#0E7490',
+            backgroundColor: '#0F172A',
           },
           headerTintColor: '#fff',
         }}
@@ -19,7 +19,7 @@ export default function RootLayout() {
         options={{
           title: 'Lugares',
           headerStyle: {
-            backgroundColor: '#0E7490',
+            backgroundColor: '#0F172A',
           },
           headerTintColor: '#fff',
         }}
@@ -30,7 +30,7 @@ export default function RootLayout() {
         options={{
           title: 'Contato',
           headerStyle: {
-            backgroundColor: '#0E7490',
+            backgroundColor: '#0F172A',
           },
           headerTintColor: '#fff',
         }}
@@ -41,7 +41,7 @@ export default function RootLayout() {
         options={{
           title: 'Sobre',
           headerStyle: {
-            backgroundColor: '#0E7490',
+            backgroundColor: '#0F172A',
           },
           headerTintColor: '#fff',
         }}
@@ -52,7 +52,7 @@ export default function RootLayout() {
         options={{
           title: 'Detalhes',
           headerStyle: {
-            backgroundColor: '#0E7490',
+            backgroundColor: '#0F172A',
           },
           headerTintColor: '#fff',
         }}

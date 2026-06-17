@@ -1,28 +1,35 @@
 import {
-  ScrollView,
-  View,
+  Dimensions,
+  ImageBackground,
+  StyleSheet,
   Text,
   TouchableOpacity,
-  StyleSheet,
+  View,
 } from 'react-native';
 
 import { router } from 'expo-router';
 
-import Header from './components/Header';
-import Footer from './components/Footer';
+const { height } = Dimensions.get('window');
 
 export default function HomeScreen() {
   return (
-    <ScrollView style={styles.container}>
-      <Header />
-
-      <View style={styles.content}>
-        <Text style={styles.title}>
-          Bem-vindo ao Turismo App
+    <ImageBackground
+      source={{
+        uri: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e',
+      }}
+      style={styles.container}
+    >
+      <View style={styles.overlay}>
+        <Text style={styles.subtitle}>
+          Voyara
         </Text>
 
-        <Text style={styles.text}>
-          Explore os melhores lugares turísticos do mundo.
+        <Text style={styles.title}>
+          Explore o Mundo
+        </Text>
+
+        <Text style={styles.description}>
+          Descubra destinos incríveis e viva experiências inesquecíveis ao redor do planeta.
         </Text>
 
         <TouchableOpacity
@@ -30,46 +37,100 @@ export default function HomeScreen() {
           onPress={() => router.push('/lugares')}
         >
           <Text style={styles.buttonText}>
-            Ver Lugares
+            Explorar Destinos
+          </Text>
+        </TouchableOpacity>
+
+        <TouchableOpacity
+          style={styles.secondaryButton}
+          onPress={() => router.push('/contato')}
+        >
+          <Text style={styles.secondaryButtonText}>
+            Contato
+          </Text>
+        </TouchableOpacity>
+
+        <TouchableOpacity
+          style={styles.secondaryButton}
+          onPress={() => router.push('/sobre')}
+        >
+          <Text style={styles.secondaryButtonText}>
+            Sobre o Projeto
           </Text>
         </TouchableOpacity>
       </View>
-
-      <Footer />
-    </ScrollView>
+    </ImageBackground>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f8fafc',
+    height,
   },
 
-  content: {
-    padding: 20,
+  overlay: {
+    flex: 1,
+    backgroundColor: 'rgba(0,0,0,0.55)',
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingHorizontal: 30,
+  },
+
+  subtitle: {
+    color: '#F59E0B',
+    fontSize: 18,
+    letterSpacing: 3,
+    marginBottom: 15,
+    fontWeight: '600',
   },
 
   title: {
-    fontSize: 30,
+    color: '#FFFFFF',
+    fontSize: 60,
     fontWeight: 'bold',
-    marginBottom: 15,
+    textAlign: 'center',
   },
 
-  text: {
-    fontSize: 18,
-    marginBottom: 20,
+  description: {
+    color: '#E2E8F0',
+    textAlign: 'center',
+    fontSize: 20,
+    marginTop: 20,
+    lineHeight: 32,
+    maxWidth: 700,
   },
 
   button: {
-    backgroundColor: '#0E7490',
-    padding: 15,
-    borderRadius: 10,
+    marginTop: 40,
+    backgroundColor: '#F59E0B',
+    paddingHorizontal: 40,
+    paddingVertical: 18,
+    borderRadius: 50,
+    width: 280,
     alignItems: 'center',
   },
 
   buttonText: {
-    color: '#fff',
+    color: '#000',
     fontWeight: 'bold',
+    fontSize: 18,
+  },
+
+  secondaryButton: {
+    marginTop: 15,
+    borderWidth: 2,
+    borderColor: '#FFFFFF',
+    paddingHorizontal: 40,
+    paddingVertical: 15,
+    borderRadius: 50,
+    width: 280,
+    alignItems: 'center',
+  },
+
+  secondaryButtonText: {
+    color: '#FFFFFF',
+    fontWeight: '600',
+    fontSize: 17,
   },
 });
